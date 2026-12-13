@@ -1,0 +1,31 @@
+# File & arsip asli game (DILARANG KERAS masuk git)
+*.arc
+*.rdb
+*.rdx
+*.fdata
+AOT3*.exe
+
+# Binary rilis besar (diunggah hanya ke GitHub Releases)
+*.exe
+*.zip
+*.7z
+*.rar
+
+# Backup, referensi, dump teks mentah & build sementara
+backup_orig/
+ref_dwo/
+work/
+release_v1.0.0/
+dist/
+build/
+*.spec
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

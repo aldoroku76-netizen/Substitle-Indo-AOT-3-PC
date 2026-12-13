@@ -1,0 +1,58 @@
+{
+  "project": "Attack on Titan 3 - Indonesian Localization",
+  "option": "OPSI B - Hybrid Anime Sub Indo (Approved)",
+  "description": "Pemetaan istilah militer, faksi, dan terminologi khas Attack on Titan yang HARUS diterjemahkan secara konsisten di seluruh 732 file teks.",
+  "term_mappings": [
+    {
+      "source_en": ["Survey Corps", "Scout Regiment"],
+      "target_id": "Pasukan Pengintai",
+      "short_form_id": "Pengintai",
+      "notes": "Untuk 'Scout' / 'Scouts' sebagai anggota/sebutan singkat gunakan 'Pengintai' atau 'Pasukan Pengintai' sesuai konteks kalimat."
+    },
+    {
+      "source_en": ["Garrison", "Garrison Regiment"],
+      "target_id": "Pasukan Penjaga",
+      "short_form_id": "Penjaga",
+      "notes": "Garrison Soldier -> Prajurit Pasukan Penjaga."
+    },
+    {
+      "source_en": ["Military Police", "Military Police Brigade", "Military Police Regiment", "MP"],
+      "target_id": "Polisi Militer",
+      "short_form_id": "Polisi Militer",
+      "notes": "Interior Police -> Polisi Militer Pedalaman / Polisi Pedalaman."
+    },
+    {
+      "source_en": ["Cadet Corps", "Training Corps"],
+      "target_id": "Korps Kadet",
+      "short_form_id": "Kadet",
+      "notes": "Cadet -> Kadet."
+    },
+    {
+      "source_en": ["Wings of Freedom"],
+      "target_id": "Sayap Kebebasan",
+      "short_form_id": "Sayap Kebebasan",
+      "notes": "Sesuaikan konteks bila berupa nama lambang/simbol agar tetap puitis dan natural."
+    },
+    {
+      "source_en": ["Nape"],
+      "target_id": "Tengkuk",
+      "short_form_id": "tengkuk",
+      "notes": "Titik lemah Titan."
+    },
+    {
+      "source_en": ["Smoke Signal", "Acoustic Shell", "Flares"],
+      "target_id": "Suar Asap",
+      "short_form_id": "Suar",
+      "notes": "Sesuaikan warna suar (Suar Asap Merah / Hijau / Hitam)."
+    }
+  ],
+  "keep_english_dnt_gear": [
+    "VME",
+    "Vertical Maneuvering",
+    "Vertical Maneuvering Equipment",
+    "ODM",
+    "ODM Gear",
+    "Thunder Spear",
+    "Thunder Spears"
+  ]
+}

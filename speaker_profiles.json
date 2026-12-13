@@ -1,0 +1,474 @@
+{
+  "project": "Attack on Titan 3 - Indonesian Localization",
+  "style_reference": "STYLE_GUIDE.md (DW Origins 4-Register Natural Indonesian)",
+  "default_profile": {
+    "register": "dialog_santai_atau_tegang_kontekstual",
+    "pronoun_self": "aku",
+    "pronoun_other": "kamu / kau (tegang) / kalian (jamak)",
+    "tone_rules": "Bahasa Indonesia natural & luwes ala DW Origins. Hindari gaya kaku/terjemahan mesin dan hindari slang 'gue/lo'. Sesuaikan ketegangan kalimat dengan situasi adegan."
+  },
+  "speakers": {
+    "0": {
+      "name": "Eren Yeager (Season 1–3)",
+      "register": "dialog_tegang_pertempuran / emosional",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu (teman), kau (musuh/Titan), kalian",
+      "tone_rules": "Panas, meledak-ledak, penuh tekad, kalimat langsung dan berapi-api. Boleh pakai 'nggak/gak', 'sialan', 'bangsat' saat marah pada Titan/pengkhianat."
+    },
+    "1": {
+      "name": "Eren Yeager (Season 4 / Dewasa)",
+      "register": "dialog_tegang_pertempuran / dingin_fatalis",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kamu",
+      "tone_rules": "Lebih tenang, berat, dingin, dan fatalistis dibanding Eren muda. Kalimat tegas dan pendek, tanpa banyak basa-basi."
+    },
+    "2": {
+      "name": "Mikasa Ackerman (Season 1–3)",
+      "register": "dialog_dingin_lugas",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu (Eren/Armin), kau (musuh)",
+      "tone_rules": "Singkat, tenang, protektif pada Eren, nyaris tanpa partikel santai berlebihan. Saat bertarung sangat lugas dan mematikan."
+    },
+    "3": {
+      "name": "Mikasa Ackerman (Season 4)",
+      "register": "dialog_dingin_lugas / melankolis",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau",
+      "tone_rules": "Tetap irit kata dan tegas, namun bernuansa lebih dewasa dan emosional saat menyangkut Eren dan rumah."
+    },
+    "4": {
+      "name": "Armin Arlert (Season 1–3 & Narator)",
+      "register": "narasi / analitis_santun",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Untuk narasi: gunakan bahasa Indonesia baku yang hidup dan sinematis (seperti narasi DW Origins). Untuk dialog: sopan, cerdas, analitis, tulus, tidak kasar."
+    },
+    "5": {
+      "name": "Armin Arlert (Season 4)",
+      "register": "analitis_tegas",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Lebih dewasa dan memikul tanggung jawab besar sebagai komandan/strategis, tetap diplomatis namun tegas dalam situasi kritis."
+    },
+    "6": {
+      "name": "Reiner Braun",
+      "register": "dialog_tegang_pertempuran / kakak_pelindung",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau / kalian",
+      "tone_rules": "Tegas, dapat diandalkan sebagai senior/prajurit; saat konflik batin/Marley terasa berat dan tertekan."
+    },
+    "8": {
+      "name": "Bertolt Hoover",
+      "register": "dialog_ragu_sopan",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Cenderung tenang, hati-hati, terkadang ragu-ragu; berubah dingin/terpaksa saat mengambil keputusan besar sebagai Colossus Titan."
+    },
+    "9": {
+      "name": "Annie Leonhart",
+      "register": "dialog_dingin_sinis",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kamu",
+      "tone_rules": "Sinis, realistis, dingin, irit kata, tidak suka basa-basi."
+    },
+    "11": {
+      "name": "Jean Kirstein (Season 1–3)",
+      "register": "dialog_santai / garis_depan",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau / kalian",
+      "tone_rules": "Ceplas-ceplos, realistis, mudah kesal tapi berjiwa pemimpin. Cocok pakai 'nggak/gak', 'udah', 'nih', 'sih', 'sialan' secara natural."
+    },
+    "12": {
+      "name": "Jean Kirstein (Season 4)",
+      "register": "dialog_tegang_pertempuran / pemimpin_lapangan",
+      "pronoun_self": "aku",
+      "pronoun_other": "kalian / kamu / kau",
+      "tone_rules": "Lebih matang sebagai pemimpin regu garis depan; komando tajam dan pragmatis."
+    },
+    "13": {
+      "name": "Connie Springer (Season 1–3)",
+      "register": "dialog_santai",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Santai, ekspresif, agak polos & ramai bersama Sasha/Jean. Bebas pakai partikel natural ('nih', 'dong', 'kok', 'banget', 'gak')."
+    },
+    "14": {
+      "name": "Connie Springer (Season 4)",
+      "register": "dialog_tegang_pertempuran",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau / kalian",
+      "tone_rules": "Lebih serius, emosional, dan terpukul oleh perang, namun tetap akrab dengan rekan 104th."
+    },
+    "15": {
+      "name": "Sasha Blouse",
+      "register": "dialog_santai / sopan_unik",
+      "pronoun_self": "aku / saya (ke atasan)",
+      "pronoun_other": "kamu / kalian / Anda (sopan lucu)",
+      "tone_rules": "Antusias (terutama soal makanan!), ceria, kadang berbicara agak sopan-polos lalu mendadak santai saat panik atau lapar."
+    },
+    "17": {
+      "name": "Krista Lenz / Historia Reiss",
+      "register": "dialog_lembut_sopan -> berwibawa",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Sebagai Krista: lembut, ramah, peduli. Sebagai Historia: jujur, tegas, berwibawa."
+    },
+    "19": {
+      "name": "Ymir",
+      "register": "dialog_santai_sinis",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kamu / kalian",
+      "tone_rules": "Blak-blakan, sarkastik, agak kasar tapi diam-diam peduli (terutama pada Krista). Cocok pakai gaya lisan tajam."
+    },
+    "20": {
+      "name": "Levi Ackerman (Season 1–3)",
+      "register": "dialog_dingin_tajam",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Irit kata, tajam, dingin, tanpa basa-basi. Sering pakai 'Cih' ('Tsk'), 'brengsek', 'sampah', 'bocah' sesuai sumber EN. Jangan pernah dibuat sopan lembek!"
+    },
+    "21": {
+      "name": "Levi Ackerman (Season 4)",
+      "register": "dialog_dingin_tajam",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Sama seperti Levi S1–3, lebih letih oleh perang tapi komandonya tetap mutlak dan menusuk."
+    },
+    "22": {
+      "name": "Hans Zoe (Season 1–3)",
+      "register": "dialog_santai_antusias",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Antusias, enerjik, eksentrik saat bicara soal Titan/riset, akrab dengan semua orang; berubah serius & cerdas saat menyusun taktik."
+    },
+    "23": {
+      "name": "Hans Zoe (Season 4 / Komandan)",
+      "register": "analitis_antusias / komandan",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Perpaduan kehangatan khas Hans dengan beban komandan Pasukan Pengintai."
+    },
+    "24": {
+      "name": "Erwin Smith",
+      "register": "komando_berwibawa",
+      "pronoun_self": "aku / saya (sidang resmi)",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Tenang, berwibawa, oratoris, dan penuh kharisma komandan. Hindari slang kasual ('gak/udah/banget'); pakai 'tidak/tak', 'sudah', kalimat komando tegas."
+    },
+    "28": {
+      "name": "Mike Zacharias",
+      "register": "dialog_singkat_veteran",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Irit bicara, tenang, wibawa prajurit veteran."
+    },
+    "29": {
+      "name": "Oluo Bozado",
+      "register": "dialog_santai_sok_senior",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Sok keren meniru Levi, suka mengomel pada junior ('anak baru', 'bocah'), pakai gaya lisan santai-tegas."
+    },
+    "30": {
+      "name": "Petra Ral",
+      "register": "dialog_ramah_tegas",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Ramah, perhatian pada junior, namun tegas dan berani saat bertempur."
+    },
+    "33": {
+      "name": "Moblit Berner",
+      "register": "dialog_sopan_panik",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "Anda (ke Hans) / kamu",
+      "tone_rules": "Asisten setia Hans; sopan, cepat panik memperingatkan Hans kalau terlalu dekat dengan Titan."
+    },
+    "42": {
+      "name": "Dot Pixis",
+      "register": "komando_berwibawa_nyentrik",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Komandan senior yang kharismatik, bijak, sekaligus agak santai/nyentrik. Pidato militernya harus berwibawa dan menggugah."
+    },
+    "43": {
+      "name": "Keith Shadis / Komandan Lapangan",
+      "register": "komando_keras",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Keras, membentak, penuh disiplin militer. Pakai perintah pendek-tegas dan sebutan keras ke kadet ('kalian para kadet!', 'bocah ingusan!')."
+    },
+    "46": {
+      "name": "Nanaba / Pemimpin Regu Veteran",
+      "register": "dialog_tegang_pertempuran",
+      "pronoun_self": "aku",
+      "pronoun_other": "kalian / kamu",
+      "tone_rules": "Tenang dan cekatan memimpin di lapangan."
+    },
+    "52": {
+      "name": "Zeke Yeager",
+      "register": "dialog_tenang_sarkastik",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Tenang, santai secara mengerikan, cerdas, sering melontarkan komentar sinis atau filosofis."
+    },
+    "53": {
+      "name": "Kenny Ackerman",
+      "register": "dialog_kasar_slengean",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Slengean, sinis, kasar, penuh tawa mengejek (mis. memanggil Levi 'si cebol'). Gaya lisan bebas dan tajam."
+    },
+    "58": {
+      "name": "Porco Galliard",
+      "register": "dialog_tegang_emosional",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Temperamental, agresif, bangga sebagai prajurit Marley."
+    },
+    "59": {
+      "name": "Pieck Finger",
+      "register": "dialog_tenang_cerdas",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Tenang, santai, tajam dalam membaca situasi."
+    },
+    "102": {
+      "name": "Kamil (Executive Officer / Ajudan Pemain)",
+      "register": "dialog_sopan_akrab",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "Komandan Regu / Anda / kamu",
+      "tone_rules": "Sopan, hormat, antusias membantu pemain (`{{hero_firstname:0}}`), namun tetap hangat dan tidak kaku seperti robot."
+    },
+    "1105": {
+      "name": "NPC Kamp / Petugas Fasilitas & Prajurit",
+      "register": "dialog_santai / ui_menu",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kamu / Anda / Komandan",
+      "tone_rules": "Ramah, informatif, komunikatif ala NPC/tutorial DW Origins."
+    },
+    "7": {
+      "name": "Reiner Braun (Season 4)",
+      "register": "dialog_dingin_tertekan",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kamu / kalian",
+      "tone_rules": "Berat, tertekan rasa bersalah, tegas di medan tempur Marley maupun menghadapi Paradis."
+    },
+    "10": {
+      "name": "Annie Leonhart (Season 4)",
+      "register": "dialog_dingin_sinis",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kamu",
+      "tone_rules": "Sinis, realistis, dingin, lelah oleh pertikaian panjang, irit kata."
+    },
+    "16": {
+      "name": "Sasha Blouse (Season 4)",
+      "register": "dialog_santai_matang",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Tetap ceria dan akrab dengan skuad, namun lebih sigap sebagai penembak jitu di medan tempur."
+    },
+    "18": {
+      "name": "Historia Reiss (Ratu / Season 4)",
+      "register": "dialog_berwibawa_lembut",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Berwibawa sebagai Ratu, namun tetap tulus dan hangat saat berbicara pribadi dengan rekan dekat."
+    },
+    "25": {
+      "name": "Marco Bodt",
+      "register": "dialog_sopan_ramah",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Sopan, penyabar, selalu menenangkan teman seangkatan."
+    },
+    "26": {
+      "name": "Thomas Wagner",
+      "register": "dialog_santai",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Kadet muda yang tulus, ramah, dan bersemangat."
+    },
+    "27": {
+      "name": "Mina Carolina",
+      "register": "dialog_santai",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Ramah, suportif, dan peduli sesama kadet."
+    },
+    "31": {
+      "name": "Gunther Schultz",
+      "register": "dialog_tegang_veteran",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Disiplin, serius, setia pada Squad Levi."
+    },
+    "32": {
+      "name": "Eld Jinn",
+      "register": "dialog_tegang_veteran",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Tenang, berwibawa sebagai wakil di Squad Levi."
+    },
+    "34": {
+      "name": "Rico Brzenska",
+      "register": "dialog_tegas_realistis",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Tegas, disiplin, agak blak-blakan sebagai komandan tim Pasukan Penjaga."
+    },
+    "35": {
+      "name": "Ian Dietrich",
+      "register": "komando_lapangan",
+      "pronoun_self": "aku",
+      "pronoun_other": "kalian / kau",
+      "tone_rules": "Tegas dan mengutamakan misi sebagai pimpinan regu elit Pasukan Penjaga."
+    },
+    "38": {
+      "name": "Marlowe Freudenberg",
+      "register": "dialog_idealis_tegas",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kamu / kau / Anda",
+      "tone_rules": "Idealis, jujur, agak kaku saat bicara tentang keadilan, tapi tulus."
+    },
+    "39": {
+      "name": "Hitch Dreyse (Season 1–3)",
+      "register": "dialog_santai_sarkastik",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau",
+      "tone_rules": "Santai, malas-malasan tapi tajam dan suka menyindir."
+    },
+    "40": {
+      "name": "Hitch Dreyse (Season 4)",
+      "register": "dialog_santai_sarkastik",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau",
+      "tone_rules": "Sarkastik dan pragmatis, tetap ceplas-ceplos."
+    },
+    "41": {
+      "name": "Hannes",
+      "register": "dialog_santai_akrab",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Akrab seperti paman sendiri kepada Eren, Mikasa, dan Armin; santai namun bisa serius saat genting."
+    },
+    "44": {
+      "name": "Nile Dok",
+      "register": "komando_formal",
+      "pronoun_self": "saya / aku",
+      "pronoun_other": "kau / Anda / kalian",
+      "tone_rules": "Resmi, kaku, disiplin sebagai Komandan Polisi Militer."
+    },
+    "45": {
+      "name": "Darius Zackly",
+      "register": "komando_resmi",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kau / kalian / Anda",
+      "tone_rules": "Berwibawa, tenang, dingin sebagai Panglima Tertinggi."
+    },
+    "47": {
+      "name": "Gelgar",
+      "register": "dialog_santai_veteran",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Santai namun tangguh sebagai veteran Pasukan Pengintai."
+    },
+    "50": {
+      "name": "Nifa",
+      "register": "dialog_sopan_sigap",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kamu / Anda",
+      "tone_rules": "Sigap dan sopan saat melapor ke atasan."
+    },
+    "51": {
+      "name": "Zeke Yeager (Season 1–3)",
+      "register": "dialog_tenang_sarkastik",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Tenang, meremehkan dengan senyum dingin, cerdas dan tak terduga."
+    },
+    "55": {
+      "name": "Floch Forster (Season 1–3)",
+      "register": "dialog_santai_emosional",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Cukup blak-blakan, realistis, mudah panik sebelum tragedi Shiganshina."
+    },
+    "56": {
+      "name": "Floch Forster (Season 4 / Yeagerists)",
+      "register": "dialog_tegang_fanatik",
+      "pronoun_self": "aku",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Dingin, keras, penuh keyakinan fanatik membela Eldia Baru."
+    },
+    "60": {
+      "name": "Gabi Braun",
+      "register": "dialog_emosional_keras",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kau / kalian",
+      "tone_rules": "Berapi-api, keras kepala, penuh semangat sebagai calon pewaris Marley."
+    },
+    "61": {
+      "name": "Falco Grice",
+      "register": "dialog_sopan_tulus",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Baik hati, sopan, realistis, dan peduli pada Gabi serta orang lain."
+    },
+    "63": {
+      "name": "Theo Magath",
+      "register": "komando_keras",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kau / kalian",
+      "tone_rules": "Tegas, dingin, realistis sebagai Komandan Marley."
+    },
+    "66": {
+      "name": "Grisha Yeager",
+      "register": "dialog_serius_emosional",
+      "pronoun_self": "aku / Ayah",
+      "pronoun_other": "kamu / kau",
+      "tone_rules": "Serius, hangat sebagai ayah, namun sarat beban dan keputusasaan saat misi."
+    },
+    "68": {
+      "name": "Yelena",
+      "register": "dialog_tenang_misterius",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "Anda / kalian",
+      "tone_rules": "Tenang, sopan tapi mengintimidasi, penuh pengabdian pada rencana Zeke."
+    },
+    "69": {
+      "name": "Onyankopon",
+      "register": "dialog_ramah_tegas",
+      "pronoun_self": "aku",
+      "pronoun_other": "kalian / kamu",
+      "tone_rules": "Ramah, terbuka, cerdas dan tulus membantu Paradis."
+    },
+    "70": {
+      "name": "Niccolo",
+      "register": "dialog_emosional_hangat",
+      "pronoun_self": "aku",
+      "pronoun_other": "kamu / kalian",
+      "tone_rules": "Awalnya angkuh/gugup, lalu tulus dan penuh emosi bila menyangkut masakan dan Sasha."
+    },
+    "71": {
+      "name": "Kiyomi Azumabito",
+      "register": "dialog_resmi_diplomatis",
+      "pronoun_self": "saya",
+      "pronoun_other": "Anda / kalian",
+      "tone_rules": "Sopan, diplomatis, bangsawan dan penuh perhitungan."
+    },
+    "72": {
+      "name": "Willy Tybur",
+      "register": "narasi / pidato_dramatis",
+      "pronoun_self": "saya / aku",
+      "pronoun_other": "kalian / saudara-saudara",
+      "tone_rules": "Oratoris, teatrikal, dramatis namun tegas di panggung Liberio."
+    },
+    "1110": {
+      "name": "NPC Kamp / Prajurit & Warga (termasuk Bruno Dönitz)",
+      "register": "dialog_santai",
+      "pronoun_self": "aku / saya",
+      "pronoun_other": "kamu / Anda",
+      "tone_rules": "Percakapan natural sehari-hari di markas/distrik, luwes dan ekspresif."
+    }
+  }
+}
