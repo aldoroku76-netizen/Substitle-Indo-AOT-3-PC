@@ -111,7 +111,8 @@ Terjemahan mengikuti panduan gaya 4 register (`STYLE_GUIDE.md`): luwes dan natur
 - `dnt_glossary.json` — Daftar 251 entri *Do Not Translate* (karakter, lokasi/Tembok, varian Titan, gear khas).
 - `term_mapping.json` — Pemetaan istilah faksi & terminologi Opsi B.
 - `speaker_profiles.json` — Profil gaya bicara 66 ID karakter utama.
-- `scripts/aot3_patcher_gui.py` — Kode sumber patcher GUI berbasis Python `tkinter`.
+- `scripts/aot3_patcher_gui.py` & `scripts/launcher_ui/` — Kode sumber launcher GUI PyWebView (Edge WebView2) dark glassmorphism dengan smooth scroll Lenis.
+- `scripts/prepare_launcher_assets.py` — Skrip generator aset ikon multi-resolusi (`.ico`, `.png`) dan background `.webp`.
 - `scripts/qa_validator.py` — Skrip pemeriksa kualitas tag, DNT, dan konsistensi istilah.
 - `scripts/rollback.py` — Skrip rollback dan verifikasi integritas berkas game.
 - `docs/previews/` — Aset tangkapan layar *in-game*.

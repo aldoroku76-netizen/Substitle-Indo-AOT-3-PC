@@ -19,6 +19,8 @@ release_v1.0.0/
 dist/
 build/
 *.spec
+scripts/launcher_ui/assets/
+assets/
 
 # Python / OS / Editor artifacts
 __pycache__/

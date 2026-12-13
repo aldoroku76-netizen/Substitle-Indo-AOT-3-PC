@@ -13,6 +13,6 @@ Seluruh perubahan penting pada proyek **Subtitle & UI Bahasa Indonesia Attack on
   - Menerapkan saduran konsisten Opsi B (`term_mapping.json`: `Pasukan Pengintai`, `Pasukan Penjaga`, `Polisi Militer`, `Korps Kadet`, `Sayap Kebebasan`, `Tengkuk`, `Suar Asap`).
 - **Validasi QA:** Lolos pemeriksaan otomatis `qa_validator.py` pada seluruh 732 file dengan **0 Errors** (integritas placeholder `{{...}}`, tag warna `<color>`, `<eu_grammar>`, newline, dan aturan DNT/Opsi B terjaga).
 - **Paket Distribusi Publik:**
-  - `AOT3_ID_Patcher_v1.0.0.exe` (installer GUI standalone Windows membundel `z_aot3_indo.arc`, auto-detect Steam, verifikasi SHA-256, dan fitur uninstall 1 klik).
+  - `AOT3_ID_Patcher_v1.0.0.exe` (launcher GUI PyWebView / Edge WebView2 dark glassmorphism dengan smooth scroll Lenis, membundel `z_aot3_indo.arc`, auto-detect Steam, verifikasi SHA-256, tombol Mainkan AOT 3, & uninstall 1 klik).
   - `AOT3_Sub_Indo_v1.0.0_Manual.zip` (arsip manual berisi `z_aot3_indo.arc` dan `CARA_PASANG.txt`).
   - `SHA256SUMS.txt` untuk verifikasi integritas berkas.
