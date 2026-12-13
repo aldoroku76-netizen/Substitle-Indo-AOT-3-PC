@@ -1,6 +1,6 @@
-# Attack on Titan 3 (PC) — Subtitle & UI Bahasa Indonesia
+# Attack on Titan 3 (PC) | Subtitle & UI Bahasa Indonesia
 
-Patch lokalisasi Bahasa Indonesia penuh (**100% — 732 file teks / 44.424 string aktif**) untuk game PC **Attack on Titan 3** (*Katana Engine / Koei Tecmo*). Dirancang sepenuhnya **non-destruktif** lewat mekanisme arsip override `z_aot3_indo.arc`, sehingga seluruh file asli game tetap utuh tanpa risiko merusak instalasi.
+Patch lokalisasi Bahasa Indonesia penuh (**100%: 732 file teks / 44.424 string aktif**) untuk game PC **Attack on Titan 3** (*Katana Engine / Koei Tecmo*). Patch ini bekerja lewat mekanisme arsip override `z_aot3_indo.arc` sehingga seluruh file asli game tetap utuh tanpa menyentuh instalasi bawaan.
 
 - **Versi Rilis:** `v1.0.0` (Final 100%)
 - **Pembuat & Maintainer:** **Timotius** ([`aldoroku76-netizen`](https://github.com/aldoroku76-netizen))
@@ -10,7 +10,11 @@ Patch lokalisasi Bahasa Indonesia penuh (**100% — 732 file teks / 44.424 strin
 
 ## Highlight Video Preview (In-Game Cutscene)
 
-[![Preview Cutscene In-Game Bahasa Indonesia](docs/previews/preview_cutscene.gif)](docs/previews/preview_cutscene.mp4)
+<p align="center">
+  <a href="docs/previews/preview_cutscene.mp4">
+    <img src="docs/previews/preview_cutscene.gif" alt="Preview Cutscene In-Game Bahasa Indonesia" width="100%" />
+  </a>
+</p>
 
 > Klik animasi di atas atau buka [**`preview_cutscene.mp4`**](docs/previews/preview_cutscene.mp4) untuk menonton video *cutscene* Full HD lengkap dengan audio.
 
@@ -18,7 +22,7 @@ Patch lokalisasi Bahasa Indonesia penuh (**100% — 732 file teks / 44.424 strin
 
 ## Statistik Translasi Final
 
-Seluruh 9 kategori teks dari paket Bahasa Inggris (`data1.arc` & `data4.arc` DX12) telah diterjemahkan tuntas dan melewati validasi QA otomatis dengan **0 Error**.
+Seluruh 9 kategori teks dari paket Bahasa Inggris (`data1.arc` & `data4.arc` DX12) sudah diterjemahkan tuntas dan lulus validasi QA otomatis dengan **0 Error**.
 
 | Kategori | Kode | Jumlah File | String Aktif | Cakupan Konten | Status |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -39,7 +43,7 @@ Seluruh 9 kategori teks dari paket Bahasa Inggris (`data1.arc` & `data4.arc` DX1
 
 ### 1. Perbandingan Teks Asli (EN) vs Terjemahan (ID)
 
-Terjemahan mengikuti panduan gaya 4 register (`STYLE_GUIDE.md`): luwes dan natural saat dialog santai, tajam dan ringkas di medan tempur, serta baku-sinematis di bagian narasi. Seluruh nama karakter, lokasi/Tembok, jenis Titan, dan `VME` / `Thunder Spear` tetap dipertahankan dalam ejaan resmi game.
+Terjemahan mengikuti panduan gaya 4 register (`STYLE_GUIDE.md`): santai untuk dialog harian, singkat untuk medan tempur, tegas untuk komando, dan sinematis untuk narasi. Nama karakter, lokasi/Tembok, jenis Titan, `VME`, dan `Thunder Spear` tetap memakai ejaan resmi game.
 
 | Konteks | Teks Inggris (EN) | Terjemahan Indonesia (ID) |
 | :--- | :--- | :--- |
@@ -57,44 +61,44 @@ Terjemahan mengikuti panduan gaya 4 register (`STYLE_GUIDE.md`): luwes dan natur
 
 | Title Menu | Pengaturan & Deskripsi |
 | :---: | :---: |
-| ![Preview Title Menu](docs/previews/preview_title.jpg) | ![Preview Pengaturan](docs/previews/preview_settings.png) |
+| <img src="docs/previews/preview_title.jpg" alt="Preview Title Menu" width="100%" /> | <img src="docs/previews/preview_settings.png" alt="Preview Pengaturan" width="100%" /> |
 
 | Dialog Cerita / Kamp | Pertempuran VME vs Titan |
 | :---: | :---: |
-| ![Preview Dialog](docs/previews/preview_dialog.png) | ![Preview Pertempuran](docs/previews/preview_battle.png) |
+| <img src="docs/previews/preview_dialog.png" alt="Preview Dialog" width="100%" /> | <img src="docs/previews/preview_battle.png" alt="Preview Pertempuran" width="100%" /> |
 
 ---
 
 ## Keunggulan Teknis
 
-1. **Override *Last-Loaded Wins* (`z_aot3_indo.arc`):** Engine Katana pada `AOT3.exe` memuat seluruh arsip `.arc` di folder `asset\archive\` secara alfabetis dan menimpa entri hash yang sama dari arsip sebelumnya. Penamaan `z_aot3_indo.arc` meng-override aset teks Bahasa Inggris di `data1.arc` maupun override PC DirectX 12 di `data4.arc` dalam satu berkas tunggal.
-2. **Nol Modifikasi File Asli:** `data0.arc`–`data4.arc`, `root.rdb`, `root.rdx`, `system.rdb`, dan `system.rdx` tidak disentuh sama sekali. Verifikasi integritas Steam (*Verify Integrity of Game Files*) tetap aman.
-3. **Konsistensi DNT & Terminologi Opsi B:** Seluruh **251 istilah DNT** (`dnt_glossary.json`) dan pemetaan faksi militer (`term_mapping.json`: *Pasukan Pengintai*, *Pasukan Penjaga*, *Polisi Militer*, *Korps Kadet*, *Sayap Kebebasan*) dijaga ketat oleh validator QA otomatis.
-4. **Integritas Tag Teknis:** Seluruh placeholder mesin (`{{d:0}}`, `{{hero_firstname:0}}`, `{{button:confirm}}`), tag warna `<color>`, aturan jamak `<eu_grammar>`, dan pemisah baris dijaga 100% identik agar tidak memicu crash di dalam game.
+1. **Override *Last-Loaded Wins* (`z_aot3_indo.arc`):** Engine Katana pada `AOT3.exe` memuat seluruh arsip `.arc` di `asset\archive\` secara alfabetis dan menimpa hash yang sama dari arsip sebelumnya. Satu file `z_aot3_indo.arc` menimpa tabel teks Bahasa Inggris di `data1.arc` serta override PC DirectX 12 di `data4.arc`.
+2. **Nol Modifikasi File Asli:** `data0.arc` sampai `data4.arc`, `root.rdb`, `root.rdx`, `system.rdb`, dan `system.rdx` tetap 100% utuh. Fitur *Verify Integrity of Game Files* di Steam tetap aman.
+3. **Konsistensi DNT & Terminologi Opsi B:** Validator QA menjaga **251 istilah DNT** (`dnt_glossary.json`) dan pemetaan faksi militer (`term_mapping.json`: *Pasukan Pengintai*, *Pasukan Penjaga*, *Polisi Militer*, *Korps Kadet*, *Sayap Kebebasan*).
+4. **Integritas Tag Teknis:** Seluruh placeholder mesin (`{{d:0}}`, `{{hero_firstname:0}}`, `{{button:confirm}}`), tag warna `<color>`, aturan jamak `<eu_grammar>`, dan pemisah baris tetap utuh agar game tidak crash.
 
 ---
 
 ## Panduan Instalasi
 
-> **Syarat Penting:** Di dalam game, setel **Display Language** ke **English**, karena patch ini menggantikan tabel string Bahasa Inggris.
+> **Syarat Penting:** Setel **Display Language** di dalam game ke **English**, karena patch ini menimpa tabel string Bahasa Inggris.
 
 ### Metode 1: Patcher Otomatis GUI (Rekomendasi)
 1. Unduh **`AOT3_ID_Patcher_v1.0.0.exe`** dari halaman [GitHub Releases](https://github.com/aldoroku76-netizen/Substitle-Indo-AOT-3-PC/releases/tag/v1.0.0).
-2. Jalankan `AOT3_ID_Patcher_v1.0.0.exe`. Aplikasi akan mencari folder instalasi Steam *Attack on Titan 3* secara otomatis (atau pilih manual lewat tombol **Browse...**).
-3. Klik **Pasang Subtitle Indonesia**. Patcher akan menyalin `z_aot3_indo.arc` ke `asset\archive\` dan memverifikasi kecocokan SHA-256.
-4. Jalankan game dan nikmati *Attack on Titan 3* dalam Bahasa Indonesia.
+2. Jalankan `AOT3_ID_Patcher_v1.0.0.exe`. Launcher mencari folder instalasi *Attack on Titan 3* lewat **Auto-Detect** (atau pilih manual lewat tombol **Pilih Folder...**).
+3. Klik **Pasang Subtitle Indonesia**. Patcher menyalin `z_aot3_indo.arc` ke `asset\archive\` dan mengecek kecocokan SHA-256.
+4. Klik **Mainkan AOT 3** atau jalankan game seperti biasa.
 
 ### Metode 2: Pemasangan Manual (Drop-in ZIP)
 1. Unduh **`AOT3_Sub_Indo_v1.0.0_Manual.zip`** dari halaman [GitHub Releases](https://github.com/aldoroku76-netizen/Substitle-Indo-AOT-3-PC/releases/tag/v1.0.0).
 2. Ekstrak file `z_aot3_indo.arc`.
 3. Salin `z_aot3_indo.arc` ke dalam folder `<Folder Instalasi Game>\asset\archive\`.
-4. Pastikan file asli `data1.arc` dan `data4.arc` tetap berada di folder yang sama (jangan dihapus atau ditimpa).
+4. Biarkan file asli `data1.arc` dan `data4.arc` tetap di folder tersebut (jangan hapus atau timpa).
 
 ---
 
 ## Uninstall / Kembali ke Bahasa Inggris
 
-- **Via Patcher GUI:** Buka `AOT3_ID_Patcher_v1.0.0.exe`, pilih folder game, lalu klik **Uninstall (Kembali ke EN)**.
+- **Via Patcher GUI:** Buka `AOT3_ID_Patcher_v1.0.0.exe`, pastikan folder game terpilih, lalu klik **Uninstall (Kembali ke EN)**.
 - **Via Manual:** Hapus file `z_aot3_indo.arc` dari `<Folder Instalasi Game>\asset\archive\`. Game langsung kembali ke Bahasa Inggris bawaan.
 
 ---
@@ -102,32 +106,32 @@ Terjemahan mengikuti panduan gaya 4 register (`STYLE_GUIDE.md`): luwes dan natur
 ## Troubleshooting
 
 - **Teks masih Bahasa Inggris setelah patch terpasang:**
-  1. Periksa menu **Display Language** di Title Menu game — pastikan terpilih **English**, bukan bahasa lain.
+  1. Cek menu **Display Language** di Title Menu game dan pilih **English**.
   2. Pastikan `z_aot3_indo.arc` berada tepat di `<Folder Game>\asset\archive\z_aot3_indo.arc` (bukan di root folder game).
-  3. Verifikasi checksum SHA-256 berkas terhadap `SHA256SUMS.txt`.
+  3. Cocokkan checksum SHA-256 file terhadap `SHA256SUMS.txt`.
 - **Windows SmartScreen memunculkan peringatan saat membuka `.exe`:**
-  - Aplikasi ini tidak ditandatangani sertifikat komersial (*unsigned PyInstaller binary*). Klik **More info → Run anyway**, atau gunakan **Metode 2 (Manual ZIP)** yang hanya berisi satu berkas data `z_aot3_indo.arc`.
-- **Save data hilang atau rusak?**
-  - Patch ini hanya memodifikasi tabel string tampilan (`asset\archive\z_aot3_indo.arc`) dan tidak menyentuh format save data sama sekali.
+  - Binary ini tidak memakai sertifikat berbayar (*unsigned PyInstaller binary*). Klik **More info -> Run anyway**, atau pakai **Metode 2 (Manual ZIP)** yang hanya berisi `z_aot3_indo.arc`.
+- **Apakah save data aman?**
+  - Aman. Patch ini hanya menimpa string tampilan (`asset\archive\z_aot3_indo.arc`) dan tidak menyentuh file save.
 
 ---
 
 ## Struktur Repositori
 
-- `README.md` — Dokumentasi proyek, statistik, preview, dan panduan pasang.
-- `STYLE_GUIDE.md` — Panduan gaya bahasa 4-register dan konvensi penulisan dialog.
-- `dnt_glossary.json` — Daftar 251 entri *Do Not Translate* (karakter, lokasi/Tembok, varian Titan, gear khas).
-- `term_mapping.json` — Pemetaan istilah faksi & terminologi Opsi B.
-- `speaker_profiles.json` — Profil gaya bicara 66 ID karakter utama.
-- `scripts/aot3_patcher_gui.py` & `scripts/launcher_ui/` — Kode sumber launcher GUI PyWebView (Edge WebView2) dark glassmorphism dengan smooth scroll Lenis.
-- `scripts/prepare_launcher_assets.py` — Skrip generator aset ikon multi-resolusi (`.ico`, `.png`) dan background `.webp`.
-- `scripts/qa_validator.py` — Skrip pemeriksa kualitas tag, DNT, dan konsistensi istilah.
-- `scripts/rollback.py` — Skrip rollback dan verifikasi integritas berkas game.
-- `docs/previews/` — Aset tangkapan layar *in-game*.
+- `README.md` : Dokumentasi proyek, statistik, preview, dan panduan pasang.
+- `STYLE_GUIDE.md` : Panduan gaya bahasa 4-register dan konvensi dialog.
+- `dnt_glossary.json` : Daftar 251 entri *Do Not Translate* (karakter, lokasi/Tembok, varian Titan, gear khas).
+- `term_mapping.json` : Pemetaan istilah faksi & terminologi Opsi B.
+- `speaker_profiles.json` : Profil gaya bicara 66 ID karakter utama.
+- `scripts/aot3_patcher_gui.py` & `scripts/launcher_ui/` : Kode sumber launcher GUI PyWebView (Edge WebView2) dark glassmorphism dengan smooth scroll Lenis.
+- `scripts/prepare_launcher_assets.py` : Skrip generator aset ikon multi-resolusi (`.ico`, `.png`) dan background `.webp`.
+- `scripts/qa_validator.py` : Skrip validasi tag, DNT, dan konsistensi istilah.
+- `scripts/rollback.py` : Skrip rollback dan verifikasi integritas file game.
+- `docs/previews/` : Aset tangkapan layar & video preview *in-game*.
 
 ---
 
 ## Disclaimer & Kredit
 
-- **Disclaimer:** Proyek ini adalah karya lokalisasi penggemar (*fan translation*) non-komersial dan tidak berafiliasi dengan pengembang maupun pemegang lisensi resmi. Seluruh hak cipta game *Attack on Titan 3* merupakan milik **KOEI TECMO GAMES**, serta waralaba *Attack on Titan / Shingeki no Kyojin* merupakan milik **Hajime Isayama** dan **Kodansha**. Repositori ini tidak mendistribusikan file eksekutabel maupun aset berhak cipta dari game asli.
+- **Disclaimer:** Proyek ini adalah karya lokalisasi penggemar (*fan translation*) non-komersial dan tidak berafiliasi dengan pengembang maupun pemegang lisensi resmi. Hak cipta game *Attack on Titan 3* dimiliki oleh **KOEI TECMO GAMES**, dan waralaba *Attack on Titan / Shingeki no Kyojin* dimiliki oleh **Hajime Isayama** serta **Kodansha**. Repositori ini tidak mendistribusikan file eksekutabel maupun aset berhak cipta dari game asli.
 - **Kredit:** Dikembangkan dan dikemas oleh **Timotius** ([`aldoroku76-netizen`](https://github.com/aldoroku76-netizen)) di bawah lisensi MIT.
