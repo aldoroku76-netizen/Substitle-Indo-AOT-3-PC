@@ -8,6 +8,14 @@ Patch lokalisasi Bahasa Indonesia penuh (**100% — 732 file teks / 44.424 strin
 
 ---
 
+## Highlight Video Preview (In-Game Cutscene)
+
+[![Preview Cutscene In-Game Bahasa Indonesia](docs/previews/preview_cutscene.gif)](docs/previews/preview_cutscene.mp4)
+
+> Klik animasi di atas atau buka [**`preview_cutscene.mp4`**](docs/previews/preview_cutscene.mp4) untuk menonton video *cutscene* Full HD lengkap dengan audio.
+
+---
+
 ## Statistik Translasi Final
 
 Seluruh 9 kategori teks dari paket Bahasa Inggris (`data1.arc` & `data4.arc` DX12) telah diterjemahkan tuntas dan melewati validasi QA otomatis dengan **0 Error**.
@@ -47,13 +55,13 @@ Terjemahan mengikuti panduan gaya 4 register (`STYLE_GUIDE.md`): luwes dan natur
 
 ### 2. Galeri Screenshot In-Game (`docs/previews/`)
 
-| Title Menu (Teruji In-Game) | Pengaturan & Deskripsi |
+| Title Menu | Pengaturan & Deskripsi |
 | :---: | :---: |
-| ![Preview Title Menu](docs/previews/preview_title.jpg) | ![Preview Pengaturan](docs/previews/preview_settings.jpg)<br>*(Tambahkan `docs/previews/preview_settings.jpg` — lihat [panduan preview](docs/previews/README.md))* |
+| ![Preview Title Menu](docs/previews/preview_title.jpg) | ![Preview Pengaturan](docs/previews/preview_settings.png) |
 
 | Dialog Cerita / Kamp | Pertempuran VME vs Titan |
 | :---: | :---: |
-| ![Preview Dialog](docs/previews/preview_dialog.jpg)<br>*(Tambahkan `docs/previews/preview_dialog.jpg`)* | ![Preview Pertempuran](docs/previews/preview_battle.jpg)<br>*(Tambahkan `docs/previews/preview_battle.jpg`)* |
+| ![Preview Dialog](docs/previews/preview_dialog.png) | ![Preview Pertempuran](docs/previews/preview_battle.png) |
 
 ---
 
